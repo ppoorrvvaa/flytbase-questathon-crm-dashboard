@@ -1,6 +1,7 @@
 # FlytBase Questathon CRM Dashboard
 
 A live Customer Success Command dashboard built for the FlytBase Questathon. It pulls real-time data via an MCP (Model Context Protocol) server to manage two enterprise accounts (Eastern Counties Police Alliance and Aldermoor Industrial Group).
+https://drive.google.com/file/d/1mFkvtZFy09YIyu1FgJpf0fHT56Z5Ucao/view?usp=sharing (an overview of the csm dashboard before other two accounts were updated)
 
 ## Features
 - **Book Worth:** Traces every pipeline value to a specific deal.
